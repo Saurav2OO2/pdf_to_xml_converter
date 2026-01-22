@@ -1,1144 +1,364 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<Document file="C:\Users\saurav\Desktop\PDF_TO_XML\DOC\sample_doc.pdf">
+<Document file="C:\Users\saurav\Desktop\PDF_TO_XML\DOC\Sample_doc_pdf_to_xml.pdf">
   <Page number="1">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="19.994998931884766">Instructions to fill the Joining Documents</Text>
-    <Text bold="false" italic="false" size="15.997499465942383">Welcome to the Highspring India Family</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Kindly mention the following details for all the documents</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Date - Mention Date as Date of Joining (Onboarding Date)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Place - Gurugram (Onboarding place)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Name - Mention your Name as per Aadhar Card</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In form – VBS/HR/FM-02</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Skip Appointment letter no.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Mention Designation as per your LOI</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Mention Permanent address.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In form – VBS/HR/FM-03</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Fill all the necessary details as required. Refer to the detail as per Aadhar card.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In form – VBS/HR/FM-09</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Kindly read thoroughly to every point and sign each and every page.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In form – VBS/HR/FM-13</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Mention document which is pending from your end ( E.g. Relieving letter, College</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">degree etc.) as on today, and provide the date by when you can submit the same to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">us.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In form – VBS/HR/FM- 07</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Kindly read all the instructions carefully, It is code of conduct, professional behavior</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">that we expect out of our employees. Sign each page of the same.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
   </Page>
   <Page number="2">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">JOINING REPORT</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I accept all the terms and conditions contained in my appointment letter  dated __ / __ /</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">______. I hereby join Highspring India LLP as __________________________ with effect from</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">today __ / __ / ____. The resume form duly filled along with the requisite certificate is</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">enclosed.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I agree to abide by the company rules as framed from time to time.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I further agree to abide by the rules, regulations, and policies of the company as framed and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">amended from time to time.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Place: -  ___________________________                                                  ___________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Signature of the incumbent</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Address: -  ________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________                              Tel:-  _____________________</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
   </Page>
   <Page number="3">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">PERSONAL DETAILS</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">1.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Name as per Aadhar Card:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">___________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">2.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Father’s/Husband Name:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">___________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">3.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Date of Joining: ____ / ____ /</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">4.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Gender: __________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">5.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Mobile No: _______________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">6.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Email Id: _________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Present Address:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Permanent Address:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Emergency Contact Name : ________________________  Mobile: __________________________</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Education (High school onwards):</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Certificate/ Degree</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Board/ University</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Year of Passing</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Division and Marks</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Employment Details:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Total Experience: ____________ Years ___________ Months</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In India ____________________ Overseas __________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Previous Company: ____________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-    <Table>
-      <Row>
-        <Cell>Certificate/ Degree</Cell>
-        <Cell>Board/ University</Cell>
-        <Cell>Year of Passing</Cell>
-        <Cell>Division and Marks</Cell>
-      </Row>
-      <Row>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-      </Row>
-      <Row>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-      </Row>
-      <Row>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-      </Row>
-      <Row>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-        <Cell></Cell>
-      </Row>
-    </Table>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
   </Page>
   <Page number="4">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Period: From ___ / ___ / ______ To ___ / ___ / ______</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Previous CTC: _________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Previous Designation: ___________________________________________________________________</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Declaration:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I hereby declare that the above information is true and correct to the best of my knowledge</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and is subject to verification by</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">(Paste your photograph)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Date: ________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Place: _______________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">_______________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Signature of Applicant</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-    <Table>
-      <Row>
-        <Cell></Cell>
-      </Row>
-    </Table>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
   </Page>
   <Page number="5">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">NON-DISCLOSURE AGREEMENT AND UNDERTAKING IN RELATION</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">TO CONFIDENTIALITY, NON -SOLICITATION AND INTELLECTUAL</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">PROPERTY</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">WHEREAS this Non-disclosure Agreement and Undertaking (“the Agreement”) is made on</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">______________________ at Gurgaon between Highspring India LLP. (VBSL) hereinafter also</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">referred as “Discloser” wherever applicable, which include Highspring India LLP. (VBSL) all</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">its branches, subsidiaries, sister companies, associates, related companies, and its clients</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and Mr./Mrs./Ms. _________________________________________________ son/ daughter of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">______________________________________________ resident of ______________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">___________________________________________________________________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">hereinafter referred as “Recipient” in order to protect certain Confidential Information or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Intellectual Property. WHEREAS the Recipient will be providing services to the Discloser</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">under the terms of employment/ contract.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">(A)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">NOW THEREFORE, this non-disclosure agreement and undertaking is made by the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Recipient with the Discloser and both parties agree that:</Text>
-    <Text bold="false" italic="false" size="12.0">1.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All designs, techniques, discoveries, inventions, ideas, improvements, specifications,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">drawings, works, systems, software, programs, manuals, data, details of customers,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">prospects, quotes, pricing, leads, materials, documentation, knowledge and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">information of or related to the Discloser (the “Materials”) which the Recipient is</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">working on/with, in contact with or in any way involved (whether at the premises of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Discloser or elsewhere), are confidential.</Text>
-    <Text bold="false" italic="false" size="12.0">2.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All designs, techniques, discoveries, inventions, ideas, improvements, specifications,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">drawings, works, systems software, programs, data, details of customers, prospects,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">quotes, pricing, leads, manuals, materials, documentation, knowledge and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">information which may now or hereafter be made, created, developed or conceived</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">by the Recipient (whether alone or jointly with a team VBSL) in the course of, in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">connection with, arising out of or resulting from (or which may reasonably be</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">expected to be in the course of, in connection with, arising out of or resulting from)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the provisions of services to the Discloser under the Agreement and Undertaking</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">(the “Invention”) shall be the sole property of the Discloser.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">3.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Material, the Invention, and all rights, ownership, copyrights, trademarks, title,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">interest and other intellectual property rights therein are the exclusive property of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Discloser.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
   </Page>
   <Page number="6">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">4.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All information relating to the customers of VBSL shall be deemed to be protected</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">by data protection, secrecy or confidentiality provisions under the laws of the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">respective countries where the Discloser is operating.  The Material, Invention, all</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">rights, ownership, copyright, trademarks, title, interest and other intellectual</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">property rights as stated in A(3), and the information as stated in A(4) are</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">hereinafter individually and collectively referred to as the “Protected Material”.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">(B)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient in his/her capacity as an employee of VBSL hereby declares and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">undertakes that:</Text>
-    <Text bold="false" italic="false" size="12.0">1.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient not have or gain access to any information relating to the customers</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of VBSL, will refrain from doing or taking any steps or actions which may lead to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">VBSL breaching any data protection, secrecy or confidentiality provisions which</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">VBSL is obliged to observe in any parts of the world and will strictly observe all such</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">data protection, secrecy or confidentiality provisions.</Text>
-    <Text bold="false" italic="false" size="12.0">2.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will hold all Material in the strictest confidence, and will not give,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">divulge, publish or reveal the Material to any party save as expressly authorized by</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Discloser in writing.</Text>
-    <Text bold="false" italic="false" size="12.0">3.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will not copy the whole or any part of the Material save as expressly</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">authorized by the Discloser in writing.</Text>
-    <Text bold="false" italic="false" size="12.0">4.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will not disclose, use, assign, transfer, sell or otherwise deal in the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Material, or use on behalf of or make available to any party, the Material save as</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">expressly authorized by the Discloser in writing.</Text>
-    <Text bold="false" italic="false" size="12.0">5.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will promptly disclose/ communicate to VBSL the existence or likely</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">existence of any of the Invention, and will promptly do or take all such steps or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">actions (including to execute any assignment of rights or any documents) as VBSL</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">may require to perfect or enforce its rights over, or obtain protection for, any of the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Invention in any part of the world at VBSL’s cost.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">6.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will not disclose to any part the purpose(s) for which the Recipient</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">have been engaged for VBSL nor the existence or contents of this</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Acknowledgement and Undertaking save as expressly authorized by VBSL in writing.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">7.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will take all steps and actions as may from time to time be necessary</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">to protect the Material and to ensure his/her compliance with all obligations under</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">this Acknowledgement and Undertaking, and will refrain from doing or taking any</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">steps or actions which may lead to the Recipient’s breaching any of obligations</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">under this Acknowledgement And Undertaking.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">8.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Recipient will promptly inform the Discloser if any of my obligations under this</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Acknowledgement and Undertaking is or appears to have been breached.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">9.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Material shall be returned/knowledge transfer/handed over by the Recipient to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Discloser upon the termination of the employment and the Recipient undertakes</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">not to retain any copies (hard or digital) or replicas thereof.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">10. The Recipient agrees that he/she will destroy and provide necessary evidence that</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">any data related to the company or its associates/customers/principals/employees</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
   </Page>
   <Page number="7">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">in its possession at the time of termination of employment is returned or destroyed</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and will be fully responsible for using it in any form thereafter.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">11. The Recipient agrees and irrevocably undertakes that he/she will not solicit work,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">directly or indirectly from VBSL’s clients/principals/suppliers/business associates or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">its holding or subsidiary entities to or from whom services are rendered or proposed</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">to be rendered by/to VBSL or all its branches, subsidiaries, sister companies,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">associates, related companies, and its clients. This clause shall survive the expiry or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">termination of this Non-disclosure Agreement and Undertaking for minimum period</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of 36 months.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">12. The Recipient undertakes not to solicit or be a party directly or indirectly to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">solicitation by others the employees of the company. This clause shall survive the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">expiry or termination of this Non-disclosure Agreement and Undertaking for</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">minimum period of 36 months.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">13. The Recipient will indemnify VBSL and keep VBSL indemnified against all losses,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">costs, expenses, claims and liabilities whatsoever which VBSL may suffer or incur in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">connection with his/her breach of any of his/her obligations under this Non-</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">disclosure Agreement and Undertaking.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">14. The obligations and liabilities arising under this Non-disclosure Agreement and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Undertaking shall continue and remain in force during the term of employment and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">even after the expiry/termination of the employment and/or the Recipient’s contact</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">with the Material, for period of 36 months from date of such expiry/termination of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the employment/ contract.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">For Highspring India LLP.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Name and Signature of the Recipient                                                            Authorized Signatory</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Declaration:</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I do hereby affirm that I shall abide by the terms of NDA and any other policy of the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">organization. And organization reserves the right to take any action in case of breach of the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">said agreement.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Name and Signature of the Recipient</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
   </Page>
   <Page number="8">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="15.997499465942383">Declaration</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I _____________________________________ Son/ daughter of __________________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">permanent resident _____________________________________________________ hereby declare</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">that I am above 18 years of age &amp; all the information provided by me at the time of joining</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">on (dd/mm/yy) ____________________ is true &amp; best of my knowledge &amp; belief.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">If it is discovered at any point of time that the information provided by me is fraud or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">misrepresented, then I would be responsible for any of the action planned by the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">organization against me.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I have understood all the terms &amp; conditions of employment and my salary structure.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">I have not submitted the below mentioned documents and if I am not able to submit below</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">mentioned documents</Text>
-    <Text bold="false" italic="false" size="12.0">1.</Text>
-    <Text bold="false" italic="false" size="12.0">2.</Text>
-    <Text bold="false" italic="false" size="12.0">3.</Text>
-    <Text bold="false" italic="false" size="12.0">4.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">by __________my joining formalities will not be treated as completed. This may lead to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">holding back the appointment letter and not limiting to processing of the salary.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In case if I am not able to perform as per the guidelines defined for management’s</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">discretion will be final in terms of penalty not limiting to termination of services as per the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">HR policy.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In case of any commitment/understanding from any of the Highspring India employee</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">please mention.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Date: _____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Name: _____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Place: ____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Signature: _________________________</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
   </Page>
   <Page number="9">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">EMPLOYEE CODE OF CONDUCT</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Purpose</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Employee Code of Conduct outlines standards of personal and professional conduct</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">that all employees must strive to uphold and behave in an ethical and professional manner</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">always. The Code provides a basis for all employees to maintain a working environment that</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">is productive, positive, enjoyable, safe and free from harassment and discrimination. It will</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">also assist managers to induct employees into the Highspring India LLP. and address any</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">circumstances that may arise which conflict with the stated standards and Values.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Scope</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Employee Code of Conduct provides clear guidelines and standards for the appropriate</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">behavior expected of Highspring India LLP. employees.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">Process</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">This Code of Conduct provides a framework for appropriate behavior for all Highspring</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">India LLP. employees where they can address ethical issues, which employees and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">management:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Conduct themselves towards other employees or colleagues, employee’s</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">representatives and their representatives, government authorities and clients.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Perform their duties and obligations.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Fulfil the mission, goals and objectives of Highspring India LLP; and</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Practice fairness and equity.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Code of Conduct is established on the following organizational values: integrity,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">honesty, conscientiousness, compassion, courtesy, fairness, and respect. This relies on</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">individuals being responsible for their own professional behavior within the provisions of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">this code, Highspring India LLP. policies, legislation and relevant industrial clauses that apply</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">to individual contracts of employment.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Where there is doubt as to the application of the Code, or the appropriate course of action</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">to be adopted, employees affected should discuss the matter with their manager.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Morbi neque. Aliquam erat volutpat. Integer ultrices lobortis eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">semper, ante vitae sollicitudin posuere, metus quam iaculis nibh, vitae scelerisque nunc massa eget</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pede. Sed velit urna, interdum vel, ultricies vel, faucibus at, quam.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec elit est, consectetuer eget, consequat quis, tempus quis, wisi. In in nunc. Class aptent taciti</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec ullamcorper fringilla eros. Fusce in sapien eu purus dapibus commodo. Cum sociis natoque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">penatibus et magnis dis parturient montes, nascetur ridiculus mus.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras faucibus condimentum odio. Sed ac ligula. Aliquam at eros.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam at ligula et tellus ullamcorper ultrices. In fermentum, lorem non cursus porttitor, diam urna</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">accumsan lacus, sed interdum wisi nibh nec nisl. Ut tincidunt volutpat urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Mauris eleifend nulla eget mauris. Sed cursus quam id felis. Curabitur posuere quam vel nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Cras dapibus dapibus nisl. Vestibulum quis dolor a felis congue vehicula. Maecenas pede purus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">tristique ac, tempus eget, egestas quis, mauris.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Curabitur non eros. Nullam hendrerit bibendum justo. Fusce iaculis, est quis lacinia pretium, pede</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus molestie lacus, at gravida wisi ante at libero.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Quisque ornare placerat risus. Ut molestie magna at mi. Integer aliquet mauris et nibh.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Ut mattis ligula posuere velit. Nunc sagittis. Curabitur varius fringilla nisl.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis pretium mi euismod erat. Maecenas id augue. Nam vulputate.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">scelerisque, dapibus a, consequat at, leo.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque libero lectus, tristique ac, consectetuer sit amet, imperdiet ut, justo. Sed aliquam odio</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">vitae tortor. Proin hendrerit tempus arcu.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">In hac habitasse platea dictumst. Suspendisse potenti. Vivamus vitae massa adipiscing est lacinia</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sodales.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec metus massa, mollis vel, tempus placerat, vestibulum condimentum, ligula. Nunc lacus metus,</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere eget, lacinia eu, varius quis, libero. Aliquam nonummy adipiscing augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">quis urna.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc viverra imperdiet enim. Fusce est. Vivamus a tellus.</Text>
   </Page>
   <Page number="10">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">CONTENTS</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">TOPICS</Text>
-    <Text bold="false" italic="false" size="12.0">1.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Purpose, Scope Process</Text>
-    <Text bold="false" italic="false" size="12.0">2.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">HR Team/ Managers/Supervisors responsibilities</Text>
-    <Text bold="false" italic="false" size="12.0">3.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees responsibilities</Text>
-    <Text bold="false" italic="false" size="12.0">4.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Personal conduct</Text>
-    <Text bold="false" italic="false" size="12.0">5.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Dress and Appearance</Text>
-    <Text bold="false" italic="false" size="12.0">6.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Personal behavior</Text>
-    <Text bold="false" italic="false" size="12.0">7.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Natural justice, fairness and equity</Text>
-    <Text bold="false" italic="false" size="12.0">8.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Use of facilities and equipment</Text>
-    <Text bold="false" italic="false" size="12.0">9.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Privacy and use of personal and official information</Text>
-    <Text bold="false" italic="false" size="12.0">10.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Records management</Text>
-    <Text bold="false" italic="false" size="12.0">11.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Information technology</Text>
-    <Text bold="false" italic="false" size="12.0">12.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Conflict of interest</Text>
-    <Text bold="false" italic="false" size="12.0">13.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Financial interests</Text>
-    <Text bold="false" italic="false" size="12.0">14.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Acceptance of commissions, gifts or benefits</Text>
-    <Text bold="false" italic="false" size="12.0">15.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Influence to secure advantage</Text>
-    <Text bold="false" italic="false" size="12.0">16.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Use of official information</Text>
-    <Text bold="false" italic="false" size="12.0">17.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employee/client boundaries</Text>
-    <Text bold="false" italic="false" size="12.0">18.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Relatives and close friends</Text>
-    <Text bold="false" italic="false" size="12.0">19.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Personal and professional behavior</Text>
-    <Text bold="false" italic="false" size="12.0">20.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Alcohol and substance abuse or misuse</Text>
-    <Text bold="false" italic="false" size="12.0">21.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Smoking</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-    <Table>
-      <Row>
-        <Cell>TOPICS</Cell>
-      </Row>
-      <Row>
-        <Cell>Purpose, Scope Process 
-1.</Cell>
-      </Row>
-      <Row>
-        <Cell>HR Team/ Managers/Supervisors responsibilities 
-2.</Cell>
-      </Row>
-      <Row>
-        <Cell>Employees responsibilities 
-3.</Cell>
-      </Row>
-      <Row>
-        <Cell>Personal conduct 
-4.</Cell>
-      </Row>
-      <Row>
-        <Cell>Dress and Appearance 
-5.</Cell>
-      </Row>
-      <Row>
-        <Cell>Personal behavior 
-6.</Cell>
-      </Row>
-      <Row>
-        <Cell>Natural justice, fairness and equity  
-7.</Cell>
-      </Row>
-      <Row>
-        <Cell>Use of facilities and equipment 
-8.</Cell>
-      </Row>
-      <Row>
-        <Cell>Privacy and use of personal and official information 
-9.</Cell>
-      </Row>
-      <Row>
-        <Cell>10. Records management</Cell>
-      </Row>
-      <Row>
-        <Cell>Information technology 
-11.</Cell>
-      </Row>
-      <Row>
-        <Cell>12. Conflict of interest</Cell>
-      </Row>
-      <Row>
-        <Cell>13. Financial interests</Cell>
-      </Row>
-      <Row>
-        <Cell>14. Acceptance of commissions, gifts or benefits</Cell>
-      </Row>
-      <Row>
-        <Cell>Influence to secure advantage 
-15.</Cell>
-      </Row>
-      <Row>
-        <Cell>16. Use of official information</Cell>
-      </Row>
-      <Row>
-        <Cell>17. Employee/client boundaries</Cell>
-      </Row>
-      <Row>
-        <Cell>18. Relatives and close friends</Cell>
-      </Row>
-      <Row>
-        <Cell>19. Personal and professional behavior</Cell>
-      </Row>
-      <Row>
-        <Cell>20. Alcohol and substance abuse or misuse</Cell>
-      </Row>
-      <Row>
-        <Cell>21. Smoking</Cell>
-      </Row>
-    </Table>
-  </Page>
-  <Page number="11">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">22.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Policies</Text>
-    <Text bold="false" italic="false" size="12.0">23.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Compliance with lawful instructions</Text>
-    <Text bold="false" italic="false" size="12.0">24.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Bullying</Text>
-    <Text bold="false" italic="false" size="12.0">25.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Discrimination and Equal Employment Opportunity</Text>
-    <Text bold="false" italic="false" size="12.0">26.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Harassment</Text>
-    <Text bold="false" italic="false" size="12.0">27.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Racial and religious vilification</Text>
-    <Text bold="false" italic="false" size="12.0">28.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Occupational safety and health</Text>
-    <Text bold="false" italic="false" size="12.0">29.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Professional development</Text>
-    <Text bold="false" italic="false" size="12.0">30.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">External employment</Text>
-    <Text bold="false" italic="false" size="12.0">31.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Ownership of products and copyright</Text>
-    <Text bold="false" italic="false" size="12.0">32.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Public conduct and media contact</Text>
-    <Text bold="false" italic="false" size="12.0">33.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Misuse</Text>
-    <Text bold="false" italic="false" size="12.0">34.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Confidentiality</Text>
-    <Text bold="false" italic="false" size="12.0">35.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Grievance handling</Text>
-    <Text bold="false" italic="false" size="12.0">36.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Breaches of the Code</Text>
-    <Text bold="false" italic="false" size="12.0">37.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Terminology</Text>
-    <Text bold="false" italic="false" size="12.0">38.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Email</Text>
-    <Text bold="false" italic="false" size="12.0">39.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Mobile Phone Usage</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">1. HR Team/ Managers/Supervisors responsibilities</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">HR Team/Managers are responsible and accountable for:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Undertaking their duties and behaving in a manner that is consistent with the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">provisions of the Employee Code of Conduct.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Informing employees in their teams about the Employee Code of Conduct, relevant</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">policies, procedures and minutes.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Providing appropriate training and/or performance counselling to ensure the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">required standard is met.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-    <Table>
-      <Row>
-        <Cell>22. Policies</Cell>
-      </Row>
-      <Row>
-        <Cell>23. Compliance with lawful instructions</Cell>
-      </Row>
-      <Row>
-        <Cell>24. Bullying</Cell>
-      </Row>
-      <Row>
-        <Cell>25. Discrimination and Equal Employment Opportunity</Cell>
-      </Row>
-      <Row>
-        <Cell>26. Harassment</Cell>
-      </Row>
-      <Row>
-        <Cell>27. Racial and religious vilification</Cell>
-      </Row>
-      <Row>
-        <Cell>28. Occupational safety and health</Cell>
-      </Row>
-      <Row>
-        <Cell>29. Professional development</Cell>
-      </Row>
-      <Row>
-        <Cell>30. External employment</Cell>
-      </Row>
-      <Row>
-        <Cell>31. Ownership of products and copyright</Cell>
-      </Row>
-      <Row>
-        <Cell>32. Public conduct and media contact</Cell>
-      </Row>
-      <Row>
-        <Cell>33. Misuse</Cell>
-      </Row>
-      <Row>
-        <Cell>34. Confidentiality</Cell>
-      </Row>
-      <Row>
-        <Cell>35. Grievance handling</Cell>
-      </Row>
-      <Row>
-        <Cell>36. Breaches of the Code</Cell>
-      </Row>
-      <Row>
-        <Cell>37. Terminology</Cell>
-      </Row>
-      <Row>
-        <Cell>38. Email</Cell>
-      </Row>
-      <Row>
-        <Cell>39. Mobile Phone Usage</Cell>
-      </Row>
-    </Table>
-  </Page>
-  <Page number="12">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Reporting any departure from the Employee Code of Conduct by themselves or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">others.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Acting consistently and fairly in dealing with behavior that breaches this code.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">2. Employees responsibilities</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All employees have a responsibility to:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Be personally responsible and accountable for their own performance, behavior and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">attendance in the workplace.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Undertake their duties and behave in a manner that is consistent with the provisions</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of the Employee Code of Conduct.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Report any departure from the Employee Code of Conduct by themselves or others.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Comply with policies and procedures.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Promote a positive, safe and healthy environment in the conduct of their work.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">3. Personal conduct</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Attendance and punctuality:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees are expected to be punctual and regular in their attendance.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">When an employee is unavoidably absent from work due to sickness or any other</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">reason, the employee should telephone their manager (or appropriate delegate)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">promptly (preferably before their normal starting time) and indicate their likely</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">return to work.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Managers may exercise their responsibility to contact employees who have not</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">contacted them directly within a reasonable timeframe to ascertain the reasons for</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">that individual’s absence.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees wishing to extend their leave must arrange this before commencing the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">leave. If the employee is on leave they must speak to their immediate manager at</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">least 2 working days before their leave ends.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">4. Dress and Appearance</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP.is well recognized and respected and projects an image to our clients.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must therefore ensure that their appearance is neat, clean and appropriate for</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">their area of work. A high standard of personal hygiene is expected always.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The Manager/HR Tam is responsible for determining the dress code appropriate to the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">environment while the manager can make exceptions for medical purposes.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Casual business wear is defined as:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Trousers, pants, skirts, suits sarees</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Modest shirts, blouses, jumpers, cardigans, non-sports jackets</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="13">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Casual business wear does not include:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Denim jeans or leggings</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Any form of sports shoes (including joggers or runners), thongs, slippers or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">dilapidated footwear</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Athletic wear</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Torn or ripped clothing (even if ‘designer’ tears)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Unsuitably revealing clothing (including backless tops or dresses, or garments that</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">reveal the midriff)</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Any clothing displaying offensive messages including racist or similar</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">5. Personal behavior</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees are required to undertake their duties in a professional, responsible,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">conscientious and ethical manner and to act in the best interests of the Highspring India</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">LLP. They are expected to act honestly in all their duties when dealing with clients,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">suppliers, contractors and fellow employees.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">6. Natural justice, fairness and equity</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">If an employee is required to investigate complaints against other employees or issues</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">affecting employees, they must act consistently, promptly, and fairly and in a timely</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">manner. The principles of natural justice must be maintained in dealing with each</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">investigation.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">7. Use of facilities and equipment</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees should take all possible care when using Highspring India LLP. property, goods,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">intellectual property and services and ensure they are used efficiently, carefully and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">honestly. unless permission has been granted by the employee’s manager, Highspring India</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">LLP. resources are not to be used for private purposes.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">8. Privacy and use of personal and official information</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees have an obligation to ensure that professional information is secured against</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">loss, misuse or unauthorized access, modification or disclosure.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees have a duty to maintain the confidentiality, integrity and security of official</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">information for which they are responsible.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">9. Records management</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees need to be aware of their record keeping responsibilities and are reminded there</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">is a legal requirement to adhere to proper records management practices and procedures.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="14">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All employees must therefore ensure that Highspring India LLP. documents are not placed</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">in unofficial or private filing systems but place such documents in official files.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must not remove documents from official files. They are controlled records, and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">must be complete, up-to-date and capable of providing organizational accountability when</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">officially scrutinized.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must not damage, dispose of, or in any other manner, interfere with official</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">documents or files. The destruction of records may only take place in accordance with a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">disposal and retention schedule, which has been approved by the Chief Executive Officer.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">10. Information technology</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must not access information which they are not authorized to access or use,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and must not allow any other person access for any reason.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must take all reasonable precautions, including password maintenance and file</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">protection measures to prevent unauthorized access and have an obligation to maintain the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">security and confidentiality of the information systems over which they have responsibility</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">or control and that are owned or used by agreement.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">11. Conflict of interest</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">If an employee becomes aware of the potential for conflict of interest then they must notify</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">their manager of the potential or actual conflict of interest. Highspring India LLP. expects</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employees to:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Declare any likely conflict of interest to supervisors; and</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Avoid any detrimental outcome as a result of a conflict of interest.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">If a conflict of interest arises where employees:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Engages or is likely to engage in activities or advances, or</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Is likely to advance personal or other interests at the expense of Highspring India</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">LLP. interests or the interests of other employees, Highspring India LLP. may then</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">intervene.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must ensure that there is no conflict or incompatibility between their personal</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">interests, whether pecuniary (e.g. money) or non-pecuniary and the impartial fulfilment of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">their duties. It is not possible to define all potential areas of conflict of interest but many</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">situations are referred to below.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Gifts and hospitality offered where there is an expectation of a return favor (which</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">may or may not be to the detriment of the Highspring India LLP.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="15">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Additional employment that prevents or hinders the performance of a person in their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">role.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Decisions regarding the employment or promotion of relatives or friends.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Promotion of or soliciting for clients for own private business</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">If an employee is in doubt as to whether a conflict exists, they must contact their manager</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">or HR Team. Wherever possible employees should disqualify themselves from situations of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">conflict of interest.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Where an employee has an impartiality, financial or proximity interest in any matter</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">regarding provisions outlined within this Code, or which might be perceived as being in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">conflict with the interest of another person who may be affected then the employee must</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">immediately disclose this to the HR Team or at the meeting if prior disclosure is not</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">possible.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">12. Financial interests</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees should avoid any financial involvement or undertaking that could directly or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">indirectly compromise or undermine the performance of their duties or the Highspring India</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">LLP. objectives or activities.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Financial conflict of interest may arise where an employee, who has a financial interest in a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">company or other business, is in a position to influence contracts or transactions between</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Highspring India LLP. and that business. This conflict may extend to any business</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">undertaking in which employees and their immediate family or the employees is acting in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">direct competition with the Highspring India LLP. activities or interests for personal gain.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">13. Acceptance of commissions, gifts or benefits</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees should not accept a gift, secret commission or a benefit from a person or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">organization outside the Highspring India LLP. if the intent of the gift or the benefit is to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">induce the employee to waive or reduce requirements or to extend a financial or other</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">benefit to a person or organization outside the Highspring India LLP.to the detriment of the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP. interests.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">As a general rule, no employee should accept a gift or benefit if it could be seen as intended</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">or likely to cause that person to:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Perform their job in a particular way, which the person would not normally do, or</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Deviate from the proper or usual course of duty.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Gifts of a nominal value generally used for promotional purposes by the donor, or moderate</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">acts of hospitality may be accepted by employees.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="16">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The employee must advise their manager of any gifts and benefits they have received as</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">soon as the gift or benefit is received and must not take advantage or seek to take</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">advantage of their position to obtain a benefit, either for themselves or for someone else.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">14. Influence to secure advantage</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">No employee shall elicit the improper influence or interest of any person to obtain</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">promotion, transfer or other advantage.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">15. Use of official information</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">While employees can contribute to public debate on social issues there are some</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">circumstances in which public comment is inappropriate. Public comment by employees</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">should not imply that the comment, although made in a private capacity, is in some way an</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">official comment by Highspring India LLP. The employee may only disclose official</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">information, with due regard to confidentiality, in order that it is in their official capacity and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">duties.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">An employee can disclose confidential or restricted information or documents acquired in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the course of their employment only when required to do so by law, in the course of their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">duty, when called to give evidence in court, or when proper authority has been given.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Approval to release confidential information on employees should be sought from the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Management</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In circumstances where employees are requested to provide information, they should</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">provide it in a timely and accurate manner and which complies with the principles of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Freedom of Information, confidentiality, and the rights of the individual.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employee’s acting in honorary capacities may be asked by third parties to make comment</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">on Highspring India LLP. policy or procedure and in such cases, employees should confine</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">comments to factual information. Where employees are privy to information of a restricted</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">nature, which may compromise the position of the Highspring India LLP. or infringe on the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">privacy of members of Highspring India LLP., the information should not be divulged.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">16. Employee/client boundaries</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The term ‘employee/client boundaries’ identifies the importance of the trust inherent in the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">relationship between employees and their clients however, breaching of employee/client</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">boundaries is going outside the limits of the employee/client relationship.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees are expected to maintain proper boundaries with clients. Employees are</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">expected to make themselves aware of any workplace and/or program-specific</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">policies/guidelines in this area.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="17">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">17. Relatives and close friends</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">A conflict of interest may arise where an employee makes or participates in decisions</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">affecting another person with whom they have a personal relationship (such as a relative,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">spouse, close friend or personal associate).</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">In cases where a conflict may arise, employees must advise their manager/HR Team.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Wherever possible employees should disqualify themselves from dealing with those</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">persons in such situations.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">18. Personal and professional behavior</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees should perform the duties associated with their position to the best of their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">ability, diligently, impartially and conscientiously. In the performance of their duties,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employees should:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Comply with legislative and industrial obligations and administrative policies.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Fulfil their Equal Employment Opportunity and Occupational Safety &amp; Health</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">obligations.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Strive to keep up to date with advances and changes in the knowledge and the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">professional and ethical standards relevant to their areas and expertise.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Maintain adequate documents to support decisions made.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Treat all persons with courtesy and sensitivity to their rights and provide all</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">necessary and appropriate assistance.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Not take or seek to take improper advantage of any official information gained in the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employment with Highspring India.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Not harass or discriminate against employees or in work practices on the grounds of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">sex, pregnancy, race (including color, ethnic background or national identity), marital</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">status, disability, sexual preference, political or religious belief, or age.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Act responsibly when becoming aware of any unethical behavior or wrong doing by</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">any employee. Such information should be forwarded to the HR Team.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Continuously improve work performance. All employees should actively pursue</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">quality improvements.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Not make disparaging remarks about other employees</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">19. Alcohol and substance abuse or misuse</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must ensure that the safety and health of other employees, volunteers and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">clients are not endangered by any misuse. The Highspring India LLP. expects employees to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">perform their jobs with skill, care and diligence. Employees should not perform any act or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">omission that is likely to have a detrimental effect on their work performance and that of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">other employees and clients. Accordingly, employees should not be under the influence of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">alcohol or other substances while they are at work or at work functions.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="18">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Possession, use or trafficking in illegal drugs on the premises is not permitted. The</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP. premises include but are not limited to all buildings, vehicles, car</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">parks, meeting rooms, and open spaces. Any such activity will be immediately referred to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the police and the Highspring India LLP. may take disciplinary action, which may include</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">termination of employment.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must notify the manager/HR Team if the taking of, or failure to take, prescribed</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">medication is likely to affect their performance and/or affect the safety of any person at the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">workplace. This is to ensure workplace safety is not jeopardized and that any performance</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">impact is properly managed. It is the responsibility of employees to follow the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">directions/precautions for any drugs prescribed by a health professional for individual use</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and/or commercially available preparations that may impact their capacity.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">20. Smoking</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Passive smoking can impact on other employees, the community and create a poor image</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of the Highspring India, which does not promote or encourage smoking. Smoking is not</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">permitted in Highspring India LLP. owned or leased vehicles or buildings.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees may only smoke in their own time during authorized breaks as set out in the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">award, agreement or employment contract and/or as authorized individually by their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">manager.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">21. Policies</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees are responsible to carry out and comply with the Highspring India LLP. policies</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and procedures and legislation. It is acknowledged that employee views, on particular</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">matters, may differ from the Highspring India, however such views must not either interfere</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">with the performance of an employee’s duty or prevent the employee from supporting the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP. objectives.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">22. Compliance with lawful instructions</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must comply with any lawful instruction given by any person having authority to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">make or give such an instruction.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">23. Bullying</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Bullying is unreasonable behavior that is directed against an individual or group by another</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">individual or group and is derived from the misuse of power over the target of the behavior.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">This may include:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Verbal abuse, shouting</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Excluding or isolating behavior</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Deliberately withholding information vital for effective work performance</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="19">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Giving employees impossible assignments</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Physical abuse</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Bullying is unacceptable conduct within the Highspring India LLP. and all reported incidents</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">will be investigated.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Whilst it is the responsibility of all employees within the Highspring India LLP.to ensure that</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">premises and facilities are free from harassment, managers have a particular and clear</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">responsibility to meet this requirement. Managers who become aware of serious breaches</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of policy must immediately notify their manager or the HR Team</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">24. Discrimination and Equal Employment Opportunity (EEO)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Anti-discrimination laws provide guidelines on respecting personal difference. Treating</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">people differently on the basis of personal characteristics is unlawful. The following are</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">examples of attributes: age, industrial activity, parental status, political belief, personal</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">association, race, ethnic background, career status, marital status, pregnancy/potential,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">lawful sexual activity, unrelated criminal record, impairment, religious belief/activity,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">physical features, gender identity, disability and sex.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Discrimination is unacceptable conduct within the Highspring India LLP and all reported</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">incidents would investigated.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">25. Harassment</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Harassment is any type of behavior that:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The other person does not want and does not return</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Offends, embarrasses, or scares them, and may be either sexual or non-sexual in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">nature</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Targets them because of their race, sex, pregnancy, or other protected attribute</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">under the law</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Constitutes a form of bullying</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Harassment does not have to be a series of incidents or an ongoing pattern of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">behavior. Neither does harassment need to be intentional to attract disciplinary</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">action. Harassment can occur in any work-related context including:</Text>
-    <Text bold="false" italic="false" size="12.0">o</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Social functions</Text>
-    <Text bold="false" italic="false" size="12.0">o</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Conferences</Text>
-    <Text bold="false" italic="false" size="12.0">o</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Office social gatherings</Text>
-    <Text bold="false" italic="false" size="12.0">o</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Business trips</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Harassment and discrimination form part of a continuum of unacceptable behavior that can</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">include sexual assault, stalking and harassing phone calls, some of which are also against</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">criminal law, which means the police may prosecute anyone who commits such acts.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="20">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Fair discipline, performance counselling or workplace control practices based only on</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">performance issues do not, in themselves, constitute harassment.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">26. Racial and religious vilification</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Racial and religious vilification is conduct that incites hatred against, serious contempt for,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">or revulsion or severe ridicule against a person or group on the grounds of racial</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">identification or religious belief or activity. Racial and religious vilification is a form of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">harassment and discrimination and is unacceptable conduct in the Highspring India LLP. All</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">reported incidents will be investigated.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">27. Occupational safety and health</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP.is committed to providing a safe and healthy workplace for all</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employees and visitors however, employees have a responsibility to make the workplace a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">safe and healthy place for all concerned, as far is reasonably practical.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">It is therefore important that employees are familiar with the standards or procedures in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">their particular area of work. If employees have not been advised of these standards or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">procedures during the induction process, they must as a matter of urgency ask their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">immediate manager to obtain the necessary information.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All employees are responsible for:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Knowing and complying with the OSH rules and guidelines</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Working so as not to endanger themselves or any other person by any act or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">omission</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Use and follow OSH instructions, training or other information</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Report all incidents, accidents, injuries and hazards to management for action</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">28. Professional development</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must continually strive to improve their professional competence, maintain their</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">knowledge and encourage the development of their skills and competence of associates.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">29. External employment</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP. will not restrain employees from working outside business hours</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">provided that the employees do not undermine or compromise the Highspring India.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees should not engage in such employment, if that employment:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Places them in conflict with their official duties, or would lead to the perception that</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">they have placed themselves in conflict with their duties;</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Is likely to affect their efficiency in the performance of their duties; or</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="21">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Involves the use of Highspring India LLP. resources for private purpose without</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">authorization or recompense.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Subject to current policies, employees may not accept outside payment for activities,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">which would be regarded as part of their normal work activities.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Ownership of products and copyright</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">All products, literary, computer programs, material in written or other format, discoveries,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">inventions and improvements in relation to such matters, together with all copyright and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">intellectual property created, authored, discovered, developed or produced by the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employee for the purpose of, or in the course of, the employee’s employment will remain</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the property of the Highspring India LLP. and will not be used by the employee other than</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">for the purpose of Highspring India business.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Unless otherwise agreed, the Highspring India LLP. retains the copyright of work produced</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">by you during your employment with the Highspring India LLP.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Upon termination of employment the employee will return all correspondence, documents,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">data, information, equipment and things, including copies thereof, belonging to the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employer that may be in the employee’s possession, custody or control.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">31. Public conduct and media contact</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees making comments in a public forum on any matter relating to the Highspring</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">India LLP. must act in a way that is in keeping with the values and protects the reputation of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Highspring India LLP. Only authorized personnel may speak with the media on behalf of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Highspring India LLP. Employees are not permitted to speak with media representatives</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">without first receiving clearance from the HR/Management.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">32. Misuse</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must not deliberately misuse Highspring India’s equipment, assets, or the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">services of other Highspring India personnel. When using Highspring India LLP. equipment,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">employees are required to follow the instructions provided in order to avoid personal injury</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and/or maintenance and replacement costs. Examples of misuse include:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Copying computer software programs regardless of whether or not the programs</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">are protected by copyright</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Use of the Highspring India LLP. letterhead paper or postage when corresponding</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">on personal or other matters not directly related to the Highspring India</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Unauthorized use of the Highspring India LLP. logos</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Falsifying, manipulating or destroying business records without specific</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">authorization</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="22">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Using the Highspring India LLP. equipment for personal commercial gain</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees provided with vehicles (private or commuter use) are expected to use them in</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">accordance with the Highspring India LLP. policy and guidelines.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">33. Confidentiality</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees may have access to personal or commercial information relating to individuals,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the public, or the financial or other operations of the Highspring India LLP. This information</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">is to be used for Highspring India purposes only and should remain secure and confidential.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">It is important that the community has confidence that information acquired by the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP.is only used for the stated purposes for which it was collected.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees must not discuss or release to any unauthorized person and/or anyone outside</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">of the Highspring India, any confidential or sensitive information relating to the Highspring</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">India LLP. and/or its operations.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">34. Grievance handling</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">It is expected that as a first step, employees will attempt to resolve the issues between</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">themselves. Where this is not appropriate or does not result in a satisfactory resolution a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">more formal procedure as outlined in the Grievance – Resolving Issues and Concerns Policy</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">can be applied.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The dispute resolution process will operate within the following principles: Confidentiality,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Impartiality, Promptness, Sensitivity, Courtesy and Respect.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Disputes may be resolved in a formal or informal manner. Where possible, as a first step and</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">with the agreement of both parties, the dispute may be resolved informally. If the dispute is</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">not resolved at the informal level then the formal process provides graduated steps for</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">further discussion and resolution at high levels of authority. A formal resolution requires a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">thorough investigation to be undertaken by Grievance Handling Committee, and the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">process documented.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Grievance Handling Committee will investigate a complaint or allegation of behavior that is</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">contrary to these standards. Investigations will be carried out with sensitivity and fairness</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and maintain confidentiality.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">35. Breaches of the Code</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the Highspring India LLP.is committed to the standards set out in the Employee Code of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Conduct. Where a breach of the Code has been identified by the Highspring India LLP. a</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">response to the breach may result in:</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Counselling</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Disciplinary action</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="23">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Termination of employment</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Suspension; or</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Laying of criminal charges or civil action</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">36. Terminology</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees refer to general employee.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Personal information means any information about an identified or identifiable</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">individual that is not available in the public domain.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Records management is the control and management of records to meet business,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">legal, fiscal and administrative requirements. It is a business imperative, a corporate</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">responsibility and a critical function performed through the collective actions of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">individuals.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">A record is recorded information in any form, including data in computer systems,</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">created or received by any employees of the (insert name of organization) in the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">course of his/her duties.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Conflicts of interest are assessed in terms of the likelihood that employees</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">possessing a particular interest could be influenced, or might appear to be</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">influenced, in the performance of their duties.</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Public comment includes public speaking engagements, comments on social media;</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">and expressing views in letters to the newspapers or in books, journals or notices, or</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">where it might be expected that the publication or circulation of the comment will</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">spread to the community at large; and</Text>
-    <Text bold="false" italic="false" size="12.0">●</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Senior Officer means the Management Team; Executive Managers.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">37. Email</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees may only use e-mail and web browsing for work related purposes and that all e-</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">mail and web access logs will be monitored for compliance with the staff position. As the</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">organization has responsibility for its computer systems and networks, it has the right to</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">make directions as to its use.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Informing people about the personal information that is collected, held and what is done</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">with it is an important privacy principle.</Text>
-    <Text bold="true" italic="false" size="10.994999885559082">38. Mobile Phone Usage</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Employees may use their personal mobiles for urgent and short conversation. While using</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">the personal mobile phone will ensure move out of the work place and talk and take care of</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">not disturbing the office decorum and work of other individuals and use mild and general</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">ring tones.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
-  </Page>
-  <Page number="24">
-    <Text bold="true" italic="false" size="12.0">Highspring India LLP</Text>
-    <Text bold="false" italic="false" size="13.994999885559082">EMPLOYEE CODE OF CONDUCT</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">By signing this statement, I declare that I acknowledge and agree to abide by this</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">Highspring India LLP. Employee Code of Conduct.</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">_____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">(signature)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">_____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">(Name)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">_____________________________</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">(Date)</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">The original signed statement should be placed in the employee’s personnel file and a copy</Text>
-    <Text bold="false" italic="false" size="10.994999885559082">should be provided to the employee.</Text>
-    <Text bold="false" italic="false" size="7.994999885559082">Highspring India – All Rights Reserved</Text>
-    <Text bold="false" italic="false" size="8.0">Zoho Sign Document ID: DFC06E636-OT1RNJUWEDRIAVYXHMRAPPG4BOEOAUDZPV1B0RL1FLU</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">pharetra nonummy pede. Mauris et orci.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Aenean nec lorem. In porttitor. Donec laoreet nonummy augue.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Suspendisse dui purus, scelerisque at, vulputate vitae, pretium mattis, nunc. Mauris eget neque at</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">sem venenatis eleifend. Ut nonummy.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Fusce aliquet pede non pede. Suspendisse dapibus lorem pellentesque magna. Integer nulla.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Donec blandit feugiat ligula. Donec hendrerit, felis et imperdiet euismod, purus ipsum pretium</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">metus, in lacinia nulla nisl eget sapien. Donec ut est in lectus consequat consequat.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Etiam eget dui. Aliquam erat volutpat. Sed at lorem in nunc porta tristique.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Proin nec augue. Quisque aliquam tempor magna. Pellentesque habitant morbi tristique senectus et</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">netus et malesuada fames ac turpis egestas.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Nunc ac magna. Maecenas odio dolor, vulputate vel, auctor ac, accumsan id, felis. Pellentesque</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">cursus sagittis felis.</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">Pellentesque porttitor, velit lacinia egestas auctor, diam eros tempus arcu, nec vulputate augue</Text>
+    <Text bold="false" italic="false" size="11.039999961853027">magna vel risus. Cras non magna vel ante adipiscing rhoncus. Vivamus a mi.</Text>
   </Page>
 </Document>

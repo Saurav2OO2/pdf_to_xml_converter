@@ -2,7 +2,7 @@ import fitz
 import camelot
 from lxml import etree
 
-input_pdf = (r"C:\Users\saurav\Desktop\PDF_TO_XML\DOC\sample_doc.pdf")
+input_pdf = (r"C:\Users\saurav\Desktop\PDF_TO_XML\DOC\Sample_doc_pdf_to_xml.pdf")
 output_xml = "output.xml"
 
 doc = fitz.open(input_pdf)
