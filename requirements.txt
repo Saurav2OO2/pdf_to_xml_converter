@@ -1,0 +1,4 @@
+PyMuPDF==1.24.7
+camelot-py[cv]==0.11.0
+lxml==5.2.1
+pdfminer.six==20231228
